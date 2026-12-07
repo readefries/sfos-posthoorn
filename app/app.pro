@@ -2,7 +2,7 @@ include(../common.pri)
 
 TARGET = posthoorn
 CONFIG += sailfishapp
-# Answering mail notifications and links, see MailUiService.
+# Answering mail notifications and links, see MailUiService, and the sharing menu, see ShareService.
 QT += dbus
 # Building outgoing mail; the rest goes through the Nemo.Email QML plugin.
 PKGCONFIG += QmfClient QmfMessageServer
@@ -27,6 +27,7 @@ HEADERS += \
     src/outgoingmessage.h \
     src/passphrasecache.h \
     src/sendingaddresses.h \
+    src/shareservice.h \
     src/signatures.h \
     src/snoozes.h \
     src/unifiedmessagelistmodel.h
@@ -46,6 +47,7 @@ SOURCES += \
     src/pgpkeys.cpp \
     src/pgpmessage.cpp \
     src/sendingaddresses.cpp \
+    src/shareservice.cpp \
     src/signatures.cpp \
     src/snoozes.cpp \
     src/unifiedmessagelistmodel.cpp
