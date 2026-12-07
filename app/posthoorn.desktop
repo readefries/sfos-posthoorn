@@ -5,6 +5,8 @@ Name=Posthoorn
 Comment=Email client
 Icon=posthoorn
 Exec=posthoorn
+# In the system's sharing menu, for files of any kind, text and links: see ShareService.
+X-Share-Methods=mail;
 
 [X-Sailjail]
 # Email gives access to the Qt Messaging Framework (messageserver and the mail store), the same
@@ -17,3 +19,12 @@ Exec=posthoorn
 Permissions=Email;Accounts;Privileged;UserDirs;RemovableMedia;MediaIndexing;Contacts
 OrganizationName=nl.readefries
 ApplicationName=posthoorn
+# Lets a share start the app: D-Bus activation for nl.readefries.posthoorn.
+ExecDBus=posthoorn
+
+[X-Share Method mail]
+Description=New mail
+Description[fr]=Nouveau message
+Description[nl]=Nieuwe e-mail
+Capabilities=application/*;audio/*;image/*;message/*;text/*;video/*;
+SupportsMultipleFiles=yes
