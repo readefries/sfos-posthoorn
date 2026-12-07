@@ -96,7 +96,7 @@
 <context>
     <name>ComposePage</name>
     <message>
-        <location filename="../qml/pages/ComposePage.qml" line="+155"/>
+        <location filename="../qml/pages/ComposePage.qml" line="+157"/>
         <source>No signature</source>
         <translation type="unfinished"></translation>
     </message>
@@ -131,7 +131,7 @@
         <translation>Le brouillon n&apos;a pas pu être enregistré : %1</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+44"/>
         <source>The original&apos;s attachments couldn&apos;t be downloaded</source>
         <translation>Les pièces jointes du message d&apos;origine n&apos;ont pas pu être téléchargées</translation>
     </message>
@@ -1841,8 +1841,16 @@
         <source>Unified inbox</source>
         <translation>Boîte de réception unifiée</translation>
     </message>
+    <message numerus="yes">
+        <location line="+36"/>
+        <source>%n shared file(s) can&apos;t be read by Posthoorn</source>
+        <translation>
+            <numerusform>%n fichier partagé ne peut pas être lu par Posthoorn</numerusform>
+            <numerusform>%n fichiers partagés ne peuvent pas être lus par Posthoorn</numerusform>
+        </translation>
+    </message>
     <message>
-        <location line="+54"/>
+        <location line="+39"/>
         <source>The mail couldn&apos;t be stored: %1</source>
         <translation>Le message n&apos;a pas pu être enregistré : %1</translation>
     </message>

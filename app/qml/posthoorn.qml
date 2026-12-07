@@ -276,6 +276,27 @@ ApplicationWindow {
         }
     }
 
+    // From the system's sharing menu: a new mail with what was shared.
+    Connections {
+        target: Share
+        onShareRequested: {
+            app.activate()
+            app.request(function() {
+                if (unreadable > 0)
+                    Notices.show(qsTr("%n shared file(s) can't be read by Posthoorn", "", unreadable),
+                                 Notice.Long, Notice.Center)
+                if (files.length === 0 && subject.length === 0 && body.length === 0)
+                    return
+                pageStack.push(Qt.resolvedUrl("pages/ComposePage.qml"), {
+                                   from: accountModel.numberOfAccounts > 0 ? accountModel.emailAddress(0) : "",
+                                   subject: subject,
+                                   bodyText: body,
+                                   sharedFiles: files
+                               })
+            })
+        }
+    }
+
     Component {
         id: outgoingComponent
         OutgoingMessage { }

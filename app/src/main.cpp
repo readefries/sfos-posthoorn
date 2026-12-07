@@ -16,6 +16,7 @@
 #include "outgoingmessage.h"
 #include "passphrasecache.h"
 #include "sendingaddresses.h"
+#include "shareservice.h"
 #include "signatures.h"
 #include "snoozes.h"
 #include "unifiedmessagelistmodel.h"
@@ -139,6 +140,14 @@ int main(int argc, char *argv[])
                                                 QQmlEngine::setObjectOwnership(mailUi, QQmlEngine::CppOwnership);
                                                 return mailUi;
                                             });
+
+    // The same for what the sharing menu sends.
+    static ShareService *share = new ShareService(app.data());
+    qmlRegisterSingletonType<ShareService>("Posthoorn", 1, 0, "Share",
+                                           [](QQmlEngine *, QJSEngine *) -> QObject * {
+                                               QQmlEngine::setObjectOwnership(share, QQmlEngine::CppOwnership);
+                                               return share;
+                                           });
 
     // Before any gpg job, which asks it for the passphrase.
     static PassphraseCache *passphraseCache = new PassphraseCache(app.data());
