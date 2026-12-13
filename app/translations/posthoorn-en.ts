@@ -96,7 +96,7 @@
 <context>
     <name>ComposePage</name>
     <message>
-        <location filename="../qml/pages/ComposePage.qml" line="+155"/>
+        <location filename="../qml/pages/ComposePage.qml" line="+157"/>
         <source>No signature</source>
         <translation type="unfinished"></translation>
     </message>
@@ -131,7 +131,7 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+44"/>
         <source>The original&apos;s attachments couldn&apos;t be downloaded</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1841,8 +1841,16 @@
         <source>Unified inbox</source>
         <translation type="unfinished"></translation>
     </message>
+    <message numerus="yes">
+        <location line="+36"/>
+        <source>%n shared file(s) can&apos;t be read by Posthoorn</source>
+        <translation>
+            <numerusform>%n shared file can&apos;t be read by Posthoorn</numerusform>
+            <numerusform>%n shared files can&apos;t be read by Posthoorn</numerusform>
+        </translation>
+    </message>
     <message>
-        <location line="+54"/>
+        <location line="+39"/>
         <source>The mail couldn&apos;t be stored: %1</source>
         <translation type="unfinished"></translation>
     </message>

@@ -39,6 +39,8 @@ Dialog {
     property bool encryptByDefault
     // Text to start with, from a mailto: link.
     property string bodyText
+    // Files to attach from the start, as the sharing menu gives them: fileName, filePath, fileSize.
+    property var sharedFiles: []
 
     property bool includeQuote: true
     property bool keepEarlierQuotes: false
@@ -364,6 +366,10 @@ Dialog {
     Component.onCompleted: {
         if (draftId > 0)
             loadDraft()
+        for (var i = 0; i < sharedFiles.length; ++i) {
+            if (!hasFile(sharedFiles[i].filePath))
+                files.append(sharedFiles[i])
+        }
         var index = indexOfAddress(from)
         if (index >= 0)
             fromBox.currentIndex = index

@@ -80,6 +80,8 @@ and sending are done by the messageserver. It can be used next to Jolla's Mail, 
 
 - The cover shows how much is unread in the unified inbox and the newest unread mails, with New
   mail and Sync buttons.
+- In the system's sharing menu: files, photos, text and links shared to Posthoorn open a new mail
+  with them.
 - With `posthoorn-default-mail`, new-mail notifications and `mailto:` links open Posthoorn.
 - In English and French; see [Translating](#translating).
 - With `posthoorn-notify-filter`, accounts can be kept quiet: their new mail comes in as before,
